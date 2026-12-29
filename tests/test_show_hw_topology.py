@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Private tests for show-hw-topology.py (not shipped to public linuxperf)."""
+"""Tests for show-hw-topology.py."""
 
 from __future__ import annotations
 

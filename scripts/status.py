@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Succinct per-tool test status for the linuxperf toolbox."""
+"""Succinct per-tool test status for the linux-toolbox repo."""
 
 from __future__ import annotations
 
@@ -84,7 +84,7 @@ def run_tool_tests(test_file: Path) -> tuple[str, int, int]:
 
 def main() -> int:
     tools = list_tools()
-    print(f"linuxperf: {ROOT}")
+    print(f"linux-toolbox: {ROOT}")
     print()
     hdr = f"{'TOOL':<28} {'TESTS':<28} {'STATUS':<6} DETAIL"
     print(hdr)
