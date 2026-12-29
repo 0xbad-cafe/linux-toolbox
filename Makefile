@@ -1,4 +1,4 @@
-# linuxperf — public toolbox
+# linux-toolbox — public host toolbox (scp/rsync/symlink into ~/bin)
 #
 #   make / make status   per-tool test status (succinct)
 #   make test            full verbose unittest suite
