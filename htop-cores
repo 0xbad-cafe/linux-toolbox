@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+rc="${XDG_CONFIG_HOME:-$HOME/.config}/htop/htoprc-cores"
+if [[ ! -f "$rc" ]]; then
+  echo "Missing $rc" >&2
+  echo "Generate it first with: ./generate_htop_config.py" >&2
+  exit 1
+fi
+exec env HTOPRC="$rc" htop "$@"
